@@ -1,0 +1,6 @@
+{
+  "name": "Calibra",
+  "description": "A precision scientific calculator with dark mode, angle modes, calculation history, memory registers, and physical constants.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
